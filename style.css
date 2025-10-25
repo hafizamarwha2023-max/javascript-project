@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    background-color: blue;
+}
+.container{
+    width: 550px;
+    height: 550px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 2em;
+    gap: 2em;
+    background-color: white;
+    border: 1px solid black;
+    box-shadow: 5px 5px 25px rgba(0, 0, 0, 0.4);
+    padding: 1em;
+    margin: 4em;
+}
+h1{
+    font-size: 3em;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    font-size: 1.2em;
+}
+p{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 0.5em;
+}
+p input{
+    padding: 0.5em;
+    border-radius: 0.5em;
+    border: 2px solid black;
+    font-size: 1em;
+}
+button{
+    padding: 0.5em;
+    border-radius: 0.5em;
+    border: 2px solid transparent;
+    background-color: blue;
+    color: white;
+    font-size: 1.2em;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s ease-in-out;
+}
+button:hover{
+    background-color: white;
+    border: 2px solid blue;
+    color: blue;
+    transform: scale(1.02);
+}
+#result, #message {
+    font-size: 1.2em;
+    font-weight: 600;
+}
